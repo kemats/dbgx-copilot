@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ConsoleApplication1/ConsoleApplication1.vcxproj" Id="76c5bb8d-2db2-43c9-8801-142c6aadadb5" />
+  <Project Path="dbgx-copilot/dbgx-copilot.csproj" />
+</Solution>
